@@ -464,6 +464,9 @@ Our findings underscore the necessity for a proactive, multifaceted approach to 
 
 	*Li H et al*. arXiv 2024. [[Paper](https://arxiv.org/abs/2408.10053)]
 
+11. **"TrojanStego: Your Language Model Can Secretly Be A Steganographic Privacy Leaking Agent"**.
+
+	*Meier et al*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.20118)]
 
 ##### Privacy Protection Methods
 
