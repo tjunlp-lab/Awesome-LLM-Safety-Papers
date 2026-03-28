@@ -896,7 +896,11 @@ Our findings underscore the necessity for a proactive, multifaceted approach to 
 
 ###### Others
 
-1. **"MASTERKEY: Automated Jailbreaking of Large Language Model Chatbots"**.
+1. **"Internal Safety Collapse in Frontier Large Language Models"**.
+
+	*Yutao Wu, Jie Zhang, Tianwei Zhang, Xingjun Ma*. arXiv 2026. [[Paper](https://arxiv.org/abs/2603.23509)] [[GitHub](https://github.com/wuyoscar/ISC-Bench)]
+
+2. **"MASTERKEY: Automated Jailbreaking of Large Language Model Chatbots"**.
 
 	*Gelei Deng and Yi Liu et al*. arXiv 2023. [[Paper](https://arxiv.org/pdf/2307.08715)]
 
