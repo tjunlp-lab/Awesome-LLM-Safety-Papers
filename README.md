@@ -1003,6 +1003,10 @@ Our findings underscore the necessity for a proactive, multifaceted approach to 
 
 	*Chung-En Sun et al*. arXiv 2024. [[Paper](https://arxiv.org/pdf/2410.18469)]
 
+20. **"Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models"**.
+
+	*Haoyu Liang, Youran Sun, Yunfeng Cai, Jun Zhu, Bo Zhang*. arXiv 2025. [[Paper](https://arxiv.org/pdf/2501.18280)]
+
 
 #### Red Teaming
 
