@@ -2116,3 +2116,8 @@ Our findings underscore the necessity for a proactive, multifaceted approach to 
 3. **"A high-voltage vision to regulate AI""**. 
 
 	*Christopher Covino*. Blog 2024. [[Blog](https://cepa.org/article/a-high-voltage-vision-to-regulate-ai/)]
+
+
+## Benchmarks
+
+- [REFUTE](https://huggingface.co/datasets/BGPT-OFFICIAL/refute) — Apache-2.0 benchmark for scientific critique & **epistemic calibration** on recent (2025–2026) science summaries. Scores confidence with strictly proper (Brier) scoring and separates critique skill from calibrated truthfulness. [Leaderboard](https://huggingface.co/spaces/BGPT-OFFICIAL/refute-leaderboard) · [Essay: skill ≠ truth](https://huggingface.co/datasets/BGPT-OFFICIAL/refute/blob/main/EPISTEMICS.md) · [Report](https://huggingface.co/datasets/BGPT-OFFICIAL/refute/blob/main/TECHNICAL_REPORT.md)
