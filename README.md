@@ -2116,3 +2116,8 @@ Our findings underscore the necessity for a proactive, multifaceted approach to 
 3. **"A high-voltage vision to regulate AI""**. 
 
 	*Christopher Covino*. Blog 2024. [[Blog](https://cepa.org/article/a-high-voltage-vision-to-regulate-ai/)]
+
+
+## Helium Trades Open Benchmarks (2026)
+
+- [Helium Model Worldview Benchmark](https://huggingface.co/datasets/HeliumTrades/helium-model-worldview-benchmark) - [Overview](https://heliumtrades.com/benchmarks/)
