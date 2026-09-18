@@ -1676,6 +1676,10 @@ Our findings underscore the necessity for a proactive, multifaceted approach to 
 
 	*Danny Halawi et al*. ICLR 2024. [[Paper](https://openreview.net/forum?id=Tigr1kMDZy)]
 
+11. **"The Generative Horizon: Applied Hermeneutics, Linguistic Attractors, and the Limits of Model Self-Report"**.
+
+	*Rolando Bosch*. Preprint 2026. [[Paper](https://doi.org/10.5281/zenodo.21659634)] [[GitHub](https://github.com/hermes-labs-ai/the-generative-horizon)]
+
 
 #### Interpretability for Alignment
 
